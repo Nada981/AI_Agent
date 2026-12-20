@@ -1,0 +1,4 @@
+Project Name: Taraf (SignAssist)
+Purpose: Translates video content into synchronized 3D Egyptian Sign Language (ESL) avatar animations.
+Tech Stack: Python, FastAPI, XLM-RoBERTa, FFmpeg, Hugging Face Spaces.
+Status: Graduation Project 2026 - Grade: Excellent.
